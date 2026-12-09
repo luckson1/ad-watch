@@ -1,0 +1,14 @@
+{
+  "name": "ad-watch",
+  "version": "0.1.0",
+  "description": "Get a Slack message when a competitor launches or stops a Meta ad.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "track": "node --env-file-if-exists=.env scripts/track.js",
+    "register": "node --env-file-if-exists=.env scripts/register-webhook.js",
+    "test": "node --test"
+  }
+}
